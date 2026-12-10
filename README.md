@@ -14,3 +14,7 @@ This repository contains the computational pipeline for mapping and analysing th
 * **`Heritability.ipynb`**: Calculates the heritability of the extracted features, leveraging the MZ/DZ twin variance.
 * **`Scov_Hip_Hip.ipynb`**: Maps the structural covariance within the hippocampus, analyzing how different topological regions vary together across the subject cohort.
 * **`RCCA.ipynb`**: Performs Regularized Canonical Correlation Analysis (RCCA) to identify the latent space connecting hippocampal variation with behavioral traits.
+
+## Support
+
+Please address any questions about the manuscript, analyses or code to [Matteo Kostner](mailto:kostneracademia@gmail.com)
