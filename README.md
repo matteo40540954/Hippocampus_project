@@ -1,6 +1,11 @@
  
-## Overview
-This repository contains the computational pipeline for mapping and analyzing the structural features of the human hippocampus. The project evaluates the heritability of hippocampal structure, its structural covariance, and its latent connections to behavioral profiles.
+# Multiscale Mapping of Human Hippocampal Structure: Heritability, Structural Covariance and Behavioural Associations
+
+## This is the repository for the preprint:
+
+
+
+This repository contains the computational pipeline for mapping and analysing the structural features of the human hippocampus. The project evaluates the heritability of hippocampal structure, its structural covariance, and its latent connections to behavioral profiles.
 
 ## Pipeline and File Structure 
 
