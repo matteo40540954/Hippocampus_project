@@ -21,7 +21,7 @@ This repository contains the computational pipeline for mapping and analysing th
 
 `getting_data/Reference_surf.ipynb` builds the group-average hippocampal midthickness surface (mean vertex positions across subjects), used as the reference surface for all plots
 
-`getting_data/Heritability.ipynb` prepares the vertex-wise input for SOLAR (subjects × vertices, with age and sex), writes the trait header and reads the SOLAR output back into vertex-ordered heritability (h²r) and p-value arrays
+`getting_data/Heritability.ipynb` prepares the vertex-wise input for SOLAR (subjects × vertices, with age and sex), writes the trait header and reads the SOLAR output back into vertex-ordered heritability and p-value arrays
 
 ### 2. Descriptive 
 
@@ -35,11 +35,11 @@ This repository contains the computational pipeline for mapping and analysing th
 
 `Analysis/Mean_struct.ipynb` computes and plots the vertex-wise mean of each structural metric across subjects on the average surface
 
-`Analysis/Heritability.ipynb` plots vertex-wise heritability (h²r) of each metric and applies FDR correction (Benjamini–Hochberg)
+`Analysis/Heritability.ipynb` plots vertex-wise heritability of each metric and applies FDR correction 
 
-`Analysis/Gradients.ipynb` hippocampus–hippocampus structural covariance per metric and its principal gradients (G1, G2), plotted on the native and unfolded surface
+`Analysis/Gradients.ipynb` hippocampus–hippocampus structural covariance per metric and its principal gradients (G1, G2), plotted on the referent surface
 
-`Analysis/RCCA.ipynb` regularised CCA linking hippocampal structure to behaviour: hippocampal and behavioural loadings averaged across 5 splits, their variability across splits, and consistency of behavioural loadings across metrics
+`Analysis/RCCA.ipynb` regularised CCA finding a latent dimension that links hippocampal structure to behaviour: hippocampal and behavioural loadings averaged across 5 splits, their variability across splits, and consistency of behavioural loadings across metrics
 
 ### 4. Spatial correlations
 
